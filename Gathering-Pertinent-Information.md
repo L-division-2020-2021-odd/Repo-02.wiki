@@ -4,5 +4,6 @@
 |S. No| Project Name| Components or Parts used| Mechanism/working Principle Identified| Links|
 |------|--------------------|------------------------|-------------------------------------------|-----------------------------------------|
 |1| RGB Lights Using an Arduino|Plastic (Acrylic) Containers/Jars, Plastic (Acrylic) Containers/Jars, Aurdino Nano R3,Digilent WS Addressable LED Strip||https://youtu.be/0-G992jKKGc|
+|2|Arduinoflake|Aurdino Nano R3|
 
  
