@@ -6,3 +6,4 @@
 |1|Hot Glue LED Matrix Lamp| Resistor 10k ohm, Resistor 330ohm,Capacitor 470 micro farad, small push button, Small rocker switch|https://youtu.be/hcuwTfCoqpE|
 |2|Freeform Snowflake |5mm white LED, Male Header Pins,3mm white LED, Resistor 1k ohm, Female Header Pins, Arduino Nano R3,Soldering iron (generic)|https://youtu.be/BLWKRVcTNMc|
 |3|Gixie Clock| Adafruit Neo pixel Ring:WS281 5050RGB,Arduino UNO|https://youtu.be/c36hkYOVwdA|
+# EXTRA INFOMATION
