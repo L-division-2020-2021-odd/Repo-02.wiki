@@ -7,7 +7,7 @@
 ## The 3D printed base is intended to provide a nice way to hold the piece in a way to expose as much of the circuitry as possible only hiding the Arduino Nano and the connections to the pins underneath.
 # 3.Gixie Clock
 ![3](https://hackster.imgix.net/uploads/attachments/661154/blob_2JBVVBcFca.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
-## Gixie Clock is a modern device that reproduces the retro beauty of Nixie tube displays. But as an antique, the glow tube has been discontinued, and the inventory is very expensive, so  to break this pattern and create a glow tube! In order to reduce the cost and extend the service life, use  of the WS2812 full-color LED, which integrates the control chip inside, which brings great convenience to the wiring. Direct hands-on, draw circuit wiring.
+## Gixie Clock is a modern device that reproduces the retro beauty of Nixie tube displays. The code and hardware of Gixie Clock is open source, you can upload your own code yourself. We keep unused IO on the PCB, you can add other hardware to the Gixie Clock. Gixie Clock uses probes and magnets, so you can change each tube at will. You don't have to worry about the time after the power failure, because we have added a clock chip inside, to ensure that the clock can continue to be clocked after the power is turned off.
 
 
 
