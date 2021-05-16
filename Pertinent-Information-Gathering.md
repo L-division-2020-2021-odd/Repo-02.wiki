@@ -19,7 +19,11 @@
 # 3.Gixie Clock
 ![3](https://hackster.imgix.net/uploads/attachments/661154/blob_2JBVVBcFca.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 ## Gixie Clock is a modern device that reproduces the retro beauty of Nixie tube displays. The code and hardware of Gixie Clock is open source, you can upload your own code yourself. We keep unused IO on the PCB, you can add other hardware to the Gixie Clock. Gixie Clock uses probes and magnets, so you can change each tube at will. You don't have to worry about the time after the power failure, because we have added a clock chip inside, to ensure that the clock can continue to be clocked after the power is turned off.(https://create.arduino.cc/projecthub/xingda/gixie-clock-7c129b)
-## Links for some decorative working models:
+# Links for some decorative working models:
+## https://youtu.be/iVqmQWKmQE0
+## 
+## 
+## 
 
 
 |S.no| Question | Answer | Objectives/Functions/Constraints|
