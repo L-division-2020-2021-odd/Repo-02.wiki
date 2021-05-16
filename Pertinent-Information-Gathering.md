@@ -23,16 +23,8 @@
 ## https://youtu.be/iVqmQWKmQE0
 ## https://youtu.be/KgTg4eoje-I
 ## https://youtu.be/iY-0zIBgZEc
-## 
 
 
-|S.no| Question | Answer | Objectives/Functions/Constraints|
-|-----|------------|---------------------|------------------------------|
-|1|What is Decorative?|something look more attractive, ornamental.| Objectives|
-|2|What should be the size of the model?|2ft * 2ft * 2ft|Constraints|
-|3|What is the purpose of kinetic architecture?|allows parts of a building to operate independently without altering the structural integrity of the building. The concept is as ancient as drawbridges in the Middle Ages, and as timely as building exterior schemes that adjust to natural elements.| Functions|
-|4|What should be the weight of the model?|0.5-1kg|Constraints|
-|5|
 
 
 
