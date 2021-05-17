@@ -28,7 +28,7 @@
 |6|it Should have elegant arts on it|
 ## Problem definition version 1.2
 Design  a model of Decorative of theme Shape Shifting, These model should be portable and Automatic in nature. It should have elegant arts on it, and also  it should be eco friendly.
-# 1.3 Identifying Client's Constraints
+# Table 1.3 Identifying Client's Constraints
 |S.no| Constraints|
 |-----|--------------|
 |1| Deadline for completing the model should be 90 days|
@@ -37,7 +37,7 @@ Design  a model of Decorative of theme Shape Shifting, These model should be por
 |4| Size of the model should be 2ft* 2ft* 2ft| |
 ## Problem definition version 1.3
 Design an decorative(Shape Shifting) model whose weight is between 0.5-1kg and dimensions are 2ft x 2ft x 2ft, and deadline for completing the model is 90 days. And budget of model is 2000-3000.
-# 1.4 Identifying Client's functions
+# Table 1.4 Identifying Client's functions
 |S.no| Functions|
 |------|------------|
 |1| Purpose of kinetic architecture should be design the  allow parts of the structure to move, without reducing overall structural integrity.|
